@@ -1,0 +1,7 @@
+# Angsil
+
+Public pages for games by Angsil (privacy policies and similar). No game code here.
+
+- Peekville Story (꼬물마을 이야기): https://wyragwort.github.io/peekville/privacy/
+
+`peekville/privacy/index.html` is built from the game project's `docs/04_production/store/privacy-policy.md`.
